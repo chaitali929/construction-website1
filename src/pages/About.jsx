@@ -44,6 +44,12 @@ function About() {
         </h1>
 
        
+<p className="hero-description">
+  For over four decades, we've earned the trust of builders, contractors, and
+  homeowners by delivering dependable service, consistent quality, and honest
+  business practices. Every order we fulfill reflects our commitment to helping
+  customers build stronger, safer, and long-lasting structures with confidence.
+</p>
 
       </section>
 
@@ -144,33 +150,29 @@ function About() {
 
         <div className="story-content">
 
-          <span>OUR STORY</span>
+      <span>OUR STORY</span>
 
-          <h2>
-            Building Relationships
-            Before Buildings
-          </h2>
+<h2>
+  Building Relationships
+  Before Buildings
+</h2>
 
-          <p>
-            At Abdul Hamid Timber Mart, we believe that
-            every successful construction project begins
-            with reliable materials and trustworthy
-            partnerships.
-          </p>
+<p>
+  At Abdul Hamid Timber Mart, we believe that every successful construction project begins with reliable materials and trustworthy partnerships. Since our journey began in 1984, we have remained committed to supporting builders, contractors, developers, and homeowners with dependable products and honest service.
+</p>
 
-          <p>
-            From residential homes and commercial spaces
-            to infrastructure developments, our products
-            have contributed to countless projects over
-            the last four decades.
-          </p>
+<p>
+  From residential homes and commercial spaces to infrastructure developments, our materials have contributed to countless projects across Kalyan, Mumbai, Thane, and surrounding regions. Every delivery reflects our dedication to quality, consistency, and customer satisfaction.
+</p>
 
-          <p>
-            Our reputation has been built through quality,
-            consistency, transparent pricing and an
-            unwavering commitment to customer
-            satisfaction.
-          </p>
+<p>
+  Over the years, we have grown through long-term relationships, built on transparency, fair pricing, and a customer-first approach. We understand that every project has unique requirements, which is why we focus on providing reliable solutions backed by industry knowledge and personalized support.
+</p>
+
+<p>
+  More than just supplying construction materials, we take pride in being a trusted partner throughout the building journey. Our goal is to help every customer complete their project with confidence, knowing they have chosen quality products from a supplier they can rely on.
+</p>
+
 
         </div>
 
@@ -251,16 +253,15 @@ function About() {
 
     <span>READY TO BUILD?</span>
 
-    <h2>
-      Let's Discuss Your
-      Next Project
-    </h2>
+  <h2>
+  Let's Discuss Your
+  Next Project
+</h2>
 
-    <p>
-      Whether you're a homeowner, contractor
-      or developer, we're ready to supply the
-      materials you need.
-    </p>
+<p>
+  Whether you're a homeowner, contractor, builder, or developer, our team is ready to help you choose the right construction materials for your project. From expert guidance and competitive pricing to timely delivery, we're committed to providing reliable solutions that keep your construction moving forward with confidence.
+</p>
+
 
   <Link to="/contact">
   <button>

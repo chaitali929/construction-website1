@@ -57,12 +57,15 @@ body {
 }
 
 .hero p {
-  max-width: 750px;
+  
+  max-width: 1150px;
   margin-top: 30px;
-  color: var(--text);
+  color: #301313;
   line-height: 1.8;
   font-size: 18px;
 }
+
+
 
 
 .supply-label {
@@ -117,6 +120,7 @@ body {
   gap: 20px;
   margin-top: 45px;
 }
+
 
 .primary-btn {
   background: var(--brown);

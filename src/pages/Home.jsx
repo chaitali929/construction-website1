@@ -150,13 +150,10 @@ const sendEmail = (e) => {
           <br />
           With Us
         </h1>
+<p>
+  Since 1984, Abdul Hamid Timber Mart has been a trusted building material supplier, serving builders, contractors, and homeowners with premium building materials for residential and commercial construction. We offer high-quality shuttering plywood in MR Grade, PF Grade, and BWP Grade, along with centring materials, centring sheets, centring wood, timber wood, Silverwood, bamboo, GI sheets, plywood formwork, and column shuttering solutions. We also stock trusted plywood brands and durable construction materials, ensuring quality, competitive pricing, timely delivery, and dependable service for every project.
+</p>
 
-        <p>
-          Abdul Hamid Timber Mart has been supplying Premium Timber,
-         Shuttering plywood PF grade / MR grade, Bamboo, Silverwood, G.I sheets and construction materials
-          to builders, contractors and homeowners for over
-          four decades.
-        </p>
 
  <div className="supply-label">
     WE SUPPLY
@@ -204,7 +201,12 @@ const sendEmail = (e) => {
   </button>
 </Link>
 
+
         </div>
+
+<p className="hero-note">
+Premium construction materials, competitive pricing, and reliable delivery for every residential and commercial project.
+</p>
 
       </section>
 
@@ -230,17 +232,14 @@ const sendEmail = (e) => {
 
         <div className="intro-right">
 
-          <p>
-            Since 1984, Abdul Hamid Timber Mart has built a reputation
-            for supplying reliable construction materials across
-            Mumbai, Thane, Kalyan and surrounding regions.
-          </p>
+     <p>
+  Since 1984, Abdul Hamid Timber Mart has built a reputation for supplying reliable <strong>construction materials</strong> across Mumbai, Thane, Kalyan, Dombivli, Bhiwandi, and surrounding regions. As a trusted <strong>building material supplier</strong>, we have been serving builders, contractors, developers, and homeowners with quality products and dependable service.
+</p>
 
-          <p>
-            From Premium Shuttering plywood PF grade / MR grade and Timber to Bamboo and GI sheets,
-            we provide products that meet professional construction
-            standards.
-          </p>
+<p>
+  From premium <strong>shuttering plywood</strong> in <strong>MR Grade, PF Grade, and BWP Grade</strong> to <strong>centring materials</strong>, <strong>timber wood</strong>, <strong>Silverwood</strong>, <strong>bamboo</strong>, <strong>Jindal GI sheets</strong>, and <strong>galvanized iron sheets</strong>, we provide durable products that meet professional construction standards. Our commitment to quality, competitive pricing, and timely delivery has made us a preferred choice for residential, commercial, and industrial construction projects.
+</p>
+
 
         </div>
 
@@ -254,14 +253,16 @@ const sendEmail = (e) => {
 
           <span>OUR PRODUCTS</span>
 
-          <h2>
-            Premium Construction
-            Materials
-          </h2>
+        <h2>
+  Premium Construction
+  Materials
+</h2>
 
-          <p>
-            Explore our range of trusted products.
-          </p>
+<p>
+  Browse our complete range of building materials, including MR Grade, PF Grade,
+  and BWP Grade plywood, centring materials, timber, bamboo, Silverwood, and
+  GI sheets, all selected to meet professional construction standards.
+</p>
 
         </div>
 
@@ -307,54 +308,49 @@ const sendEmail = (e) => {
             Construction Materials
           </h2>
 
-          <p>
-            Our commitment to quality, transparent pricing,
-            and long-term customer relationships has made
-            us a preferred supplier for contractors and
-            developers across Maharashtra.
-          </p>
+      <p>
+  Our commitment to quality, transparent pricing, and long-term customer relationships has made us a preferred building material supplier for contractors, builders, developers, and homeowners across Maharashtra. With reliable delivery, premium construction materials, and personalized service, we help ensure every project is completed with confidence and lasting quality.
+</p>
 
         </div>
 
         <div className="why-right">
+<div className="feature-box">
+  <h3>Premium Quality</h3>
 
-          <div className="feature-box">
-            <h3>Premium Quality</h3>
+  <p>
+    Carefully sourced construction materials from trusted manufacturers,
+    ensuring strength, durability, and consistent performance for every project.
+  </p>
+</div>
 
-            <p>
-              Carefully sourced materials from
-              trusted manufacturers.
-            </p>
-          </div>
+<div className="feature-box">
+  <h3>Competitive Pricing</h3>
 
-          <div className="feature-box">
-            <h3>Competitive Pricing</h3>
+  <p>
+    Fair and transparent pricing on shuttering plywood, timber,
+    centring materials, and bulk orders without compromising on quality.
+  </p>
+</div>
 
-            <p>
-              Best value for builders,
-              contractors and bulk orders.
-            </p>
-          </div>
+<div className="feature-box">
+  <h3>Trusted Since 1984</h3>
 
-          <div className="feature-box">
-            <h3>Trusted Since 1984</h3>
+  <p>
+    Over four decades of experience serving builders, contractors,
+    developers, and homeowners with reliable building materials.
+  </p>
+</div>
 
-            <p>
-              Four decades of industry
-              experience and trust.
-            </p>
-          </div>
+<div className="feature-box">
+  <h3>Reliable Delivery</h3>
 
-          <div className="feature-box">
-            <h3>Reliable Delivery</h3>
-
-            <p>
-              Timely supply for projects
-              of every size.
-            </p>
-          </div>
-
-        </div>
+  <p>
+    Prompt and dependable delivery across Kalyan, Mumbai, Thane,
+    and surrounding areas to keep your projects on schedule.
+  </p>
+</div>
+</div>
 
       </section>
 
@@ -371,12 +367,9 @@ const sendEmail = (e) => {
     For More Than Four Decades
   </h2>
 
-  <p className="partners-subtitle">
-    We proudly supply Timber, Shuttering plywood PF grade / MR grade and construction
-    materials to leading builders, contractors and
-    infrastructure companies across Maharashtra.
-  </p>
-
+ <p className="partners-subtitle">
+  We proudly supply premium shuttering plywood (MR Grade, PF Grade & BWP Grade), timber, centring materials, bamboo, Silverwood, GI sheets, and other quality construction materials to leading builders, contractors, developers, and infrastructure companies across Maharashtra.
+</p>
   <div className="trust-stats">
 
     <div className="trust-box">
