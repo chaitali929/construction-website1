@@ -18,7 +18,7 @@ function Materials() {
       size: "2ft – 24ft",
       image: Bamboo,
       gallery: [Bamboo, Bamboo, Bamboo, Bamboo],
-      desc: "Strong, flexible and eco-friendly bamboo used in scaffolding and construction support. Widely preferred for temporary structures due to durability and cost efficiency."
+      desc: "Strong, flexible, and eco-friendly bamboo** is widely used for scaffolding and construction support. Its high strength and lightweight nature make it easy to handle and install. Bamboo is durable, reusable, and cost-effective, making it ideal for temporary structures. It is also a sustainable, renewable material trusted by builders for safe and reliable construction projects."
     },
     {
       id: "gi-sheet",
@@ -26,7 +26,7 @@ function Materials() {
       size: "8ft – 12ft",
       image: Gisheet,
       gallery: [Gisheet, Gisheet, Gisheet, Gisheet],
-      desc: "Galvanized iron sheets used in roofing and cladding. Highly resistant to rust, weather conditions and long-term exposure."
+      desc: "Galvanized Iron (GI) Sheets** are widely used for roofing, cladding, and industrial construction. Coated with zinc, they offer excellent resistance to rust, corrosion, and harsh weather conditions. Their high durability, low maintenance, and long lifespan make them a cost-effective choice for residential, commercial, and industrial buildings. Strong and reliable, GI sheets provide lasting protection and a clean, modern finish"
     },
     {
       id: "munda",
@@ -34,7 +34,8 @@ function Materials() {
       size: "8ft – 20ft",
       image: Munda,
       gallery: [Munda, Munda, Munda, Munda],
-      desc: "Heavy-duty wooden poles used for shuttering and construction support. Known for strength and load-bearing capacity in site work."
+      desc: "Wooden Poles** are heavy-duty support materials widely used for shuttering, scaffolding, and construction work. Known for their excellent strength and load-bearing capacity, they provide stable support during building projects. Durable and reliable, wooden poles are ideal for temporary structures and are trusted by contractors for safe and efficient site operations."
+
     },
     {
       id: "silver-wood",
@@ -42,14 +43,15 @@ function Materials() {
       size: "4×1.5, 6×1.5, 4×3",
       image: Silverwood,
       gallery: [Silverwood, Silverwood, Silverwood, Silverwood],
-      desc: "Premium quality silver wood used in framing and structural work, available in mutiple specifications including 7\"dora, 7.5dora, 8dora and calicut for smooth finish and long lasting durability."
+      desc: "Premium Silver Wood** is widely used for framing, shuttering, and structural construction work. Known for its strength, durability, and smooth finish, it is ideal for a wide range of residential, commercial, and industrial projects. Carefully selected for quality, it offers excellent stability, long-lasting performance, and reliable support for all types of construction applications."
+
     },
  {
   id: "shuttering-plywood",
   name: "Shuttering plywood PF grade / MR grade",
   image: Plywood,
   gallery: [Plywood, Plywood, Plywood, Plywood],
-  desc: "High-quality plywood used in shuttering, interiors and construction. Water-resistant and ideal for heavy-duty usage."
+  desc: "High-quality plywood** designed for shuttering, interior applications, and construction projects. Engineered for strength and durability, it offers excellent load-bearing capacity and reliable performance. Its water-resistant properties make it suitable for demanding environments, while the smooth surface ensures a clean finish. Ideal for residential, commercial, and industrial use, it is a dependable choice for heavy-duty applications."
 }
   ];
 

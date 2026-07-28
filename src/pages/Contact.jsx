@@ -55,9 +55,8 @@ const sendEmail = (e) => {
 </h1>
 
         <p>
-          Whether you're planning a home, commercial
-          project, renovation or large-scale development,
-          we're here to supply the materials you need.
+        Whether you're building your dream home, developing a commercial property, renovating an existing space, or managing a large-scale construction project, we're here to support you every step of the way. We supply a wide range of high-quality construction materials that meet industry standards for strength, durability, and reliability. Our products are carefully sourced to ensure consistent quality and long-lasting performance. With a commitment to timely delivery and competitive pricing, we help keep your projects on schedule and within budget. Our experienced team is always ready to assist you in selecting the right materials for your specific requirements. Whether your project is big or small, we strive to provide dependable products and exceptional customer service. Build with confidence knowing you have a trusted partner for all your construction material needs.
+
         </p>
 
       </section>
