@@ -3,10 +3,25 @@ import { useState, useEffect, useCallback } from "react";
 import "../styles/Materials.css";
 import { Helmet } from "react-helmet-async";
 import Bamboo from "../assets/Bamboo1.png";
+import Bamboo2 from "../assets/Bamboo2.jpg";
+import Bamboo3 from "../assets/Bamboo3.jpg";
+import Bamboo4 from "../assets/Bamboo4.jpg";
 import Gisheet from "../assets/Gi sheets1.png";
+import Gisheet2 from "../assets/gisheet2.jpg";
+import Gisheet3 from "../assets/gisheet3.jpg";
+import Gisheet4 from "../assets/gisheet4.png";
 import Munda from "../assets/Munda1.png";
+import Munda2 from "../assets/Munda2.jpg";
+import Munda3 from "../assets/Munda3.jpg";
+import Munda4 from "../assets/Munda4.jpg";
 import Silverwood from "../assets/Silverwood_material.png";
+import Silverwood2 from "../assets/silverwood2.jpg";
+import Silverwood3 from "../assets/silverwood3.jpg";
+import Silverwood4 from "../assets/silverwood4.jpg";
 import Plywood from "../assets/Plywood_pf_mf.png";
+import Plywood2 from "../assets/plywood2.jpg";
+import Plywood3 from "../assets/plywood3.jpg";
+import Plywood4 from "../assets/plywood4.jpg";
 import { useLocation } from "react-router-dom";
 
 function Materials() {
@@ -17,7 +32,7 @@ function Materials() {
       name: "Bamboo",
       size: "2ft – 24ft",
       image: Bamboo,
-      gallery: [Bamboo, Bamboo, Bamboo, Bamboo],
+      gallery: [Bamboo, Bamboo2, Bamboo3, Bamboo4],
       desc: "Strong, flexible, and eco-friendly bamboo is widely used for scaffolding and construction support. Its high strength and lightweight nature make it easy to handle and install. Bamboo is durable, reusable, and cost-effective, making it ideal for temporary structures. It is also a sustainable, renewable material trusted by builders for safe and reliable construction projects."
     },
     {
@@ -25,7 +40,7 @@ function Materials() {
       name: "G.I Sheet",
       size: "8ft – 12ft",
       image: Gisheet,
-      gallery: [Gisheet, Gisheet, Gisheet, Gisheet],
+      gallery: [Gisheet, Gisheet2, Gisheet3, Gisheet4],
       desc: "Galvanized Iron (GI) Sheets are widely used for roofing, cladding, and industrial construction. Coated with zinc, they offer excellent resistance to rust, corrosion, and harsh weather conditions. Their high durability, low maintenance, and long lifespan make them a cost-effective choice for residential, commercial, and industrial buildings. Strong and reliable, GI sheets provide lasting protection and a clean, modern finish"
     },
     {
@@ -33,7 +48,7 @@ function Materials() {
       name: "Munda (Casuarina pole)",
       size: "8ft – 20ft",
       image: Munda,
-      gallery: [Munda, Munda, Munda, Munda],
+      gallery: [Munda, Munda2, Munda3, Munda4],
       desc: "Wooden Poles are heavy-duty support materials widely used for shuttering, scaffolding, and construction work. Known for their excellent strength and load-bearing capacity, they provide stable support during building projects. Durable and reliable, wooden poles are ideal for temporary structures and are trusted by contractors for safe and efficient site operations."
 
     },
@@ -42,7 +57,7 @@ function Materials() {
       name: "Silver Wood",
       size: "4×1.5, 6×1.5, 4×3",
       image: Silverwood,
-      gallery: [Silverwood, Silverwood, Silverwood, Silverwood],
+      gallery: [Silverwood, Silverwood2, Silverwood3, Silverwood4],
       desc: "Premium Silver Wood is widely used for framing, shuttering, and structural construction work. Known for its strength, durability, and smooth finish, it is ideal for a wide range of residential, commercial, and industrial projects. Carefully selected for quality, it offers excellent stability, long-lasting performance, and reliable support for all types of construction applications."
 
     },
@@ -50,7 +65,7 @@ function Materials() {
   id: "shuttering-plywood",
   name: "Shuttering plywood PF grade / MR grade",
   image: Plywood,
-  gallery: [Plywood, Plywood, Plywood, Plywood],
+  gallery: [Plywood, Plywood2, Plywood3, Plywood4],
   desc: "High-quality plywood designed for shuttering, interior applications, and construction projects. Engineered for strength and durability, it offers excellent load-bearing capacity and reliable performance. Its water-resistant properties make it suitable for demanding environments, while the smooth surface ensures a clean finish. Ideal for residential, commercial, and industrial use, it is a dependable choice for heavy-duty applications."
 }
   ];
