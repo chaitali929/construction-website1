@@ -3,32 +3,36 @@ import { useState, useEffect, useCallback } from "react";
 import "../styles/Materials.css";
 import { Helmet } from "react-helmet-async";
 import Bamboo from "../assets/Bamboo1.png";
-import Bamboo2 from "../assets/bamboo2.jpg";
-import Bamboo3 from "../assets/bamboo3.jpg";
-import Bamboo4 from "../assets/bamboo4.jpg";
+import Bamboo2 from "../assets/bamboo2.JPG";
+import Bamboo3 from "../assets/bamboo3.JPG";
+import Bamboo4 from "../assets/bamboo4.JPG";
 import Bamboo5 from "../assets/bamboo5.jpg";
 import Bamboo6 from "../assets/bamboo6.jpg";
 import Bamboo7 from "../assets/bamboo7.jpg";
+
 import Gisheet from "../assets/Gi sheets1.png";
-import Gisheet2 from "../assets/gisheet2.jpg";
-import Gisheet3 from "../assets/gisheet3.jpg";
-import Gisheet4 from "../assets/gisheet4.png";
+import Gisheet2 from "../assets/gisheet2.JPG";
+import Gisheet3 from "../assets/gisheet3.JPG";
+import Gisheet4 from "../assets/gisheet4.PNG";
 import Gisheet5 from "../assets/gisheet5.png";
+
 import Munda from "../assets/Munda1.png";
-import Munda2 from "../assets/Munda2.jpg";
-import Munda3 from "../assets/Munda3.jpg";
-import Munda4 from "../assets/Munda4.jpg";
+import Munda2 from "../assets/Munda2.JPG";
+import Munda3 from "../assets/Munda3.JPG";
+import Munda4 from "../assets/Munda4.JPG";
 import Munda5 from "../assets/Munda5.jpg";
+
 import Silverwood from "../assets/Silverwood_material.png";
-import Silverwood2 from "../assets/silverwood2.jpg";
-import Silverwood3 from "../assets/silverwood3.jpg";
+import Silverwood2 from "../assets/silverwood2.JPG";
+import Silverwood3 from "../assets/silverwood3.JPG";
 import Silverwood4 from "../assets/silverwood4.jpg";
 import Silverwood5 from "../assets/silverwood5.jpg";
 import Silverwood6 from "../assets/silverwood6.jpg";
 import Silverwood7 from "../assets/silverwood7.jpg";
+
 import Plywood from "../assets/Plywood_pf_mf.png";
-import Plywood2 from "../assets/plywood2.jpg";
-import Plywood3 from "../assets/plywood3.jpg";
+import Plywood2 from "../assets/plywood2.JPG";
+import Plywood3 from "../assets/plywood3.JPG";
 import Plywood4 from "../assets/plywood4.jpg";
 import { useLocation } from "react-router-dom";
 
