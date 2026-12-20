@@ -18,7 +18,7 @@ import Munda from "../assets/Munda1.png";
 import Munda2 from "../assets/Munda2.JPG";
 import Munda3 from "../assets/Munda3.JPG";
 import Munda4 from "../assets/Munda4.JPG";
-import Munda5 from "../assets/Munda5.JPG";
+import Munda5 from "../assets/Munda5.jpg";
 import Silverwood from "../assets/Silverwood_material.png";
 import Silverwood2 from "../assets/silverwood2.JPG";
 import Silverwood3 from "../assets/silverwood3.JPG";
