@@ -15,6 +15,7 @@ import RustomjeeLogo from "../assets/Rustomji-logo.png";
 import WadhwaLogo from "../assets/Wadhwa-logo.jpeg";
 import TharwaniLogo from "../assets/Tharwani-Logo.png";
 
+
 function Home() {
 
   const form = useRef();
@@ -46,27 +47,32 @@ const sendEmail = (e) => {
   Silverwood,
   Plywood,
 };
-  const materials = [
+ 
+ const materials = [
   {
     title: "Bamboo",
     image: imageMap["Bamboo"],
+    path: "/materials",
   },
   {
     title: "G.I sheet",
     image: imageMap["GI sheet"],
+    path: "/materials",
   },
   {
     title: "Munda",
     image: imageMap["Munda"],
+    path: "/materials",
   },
   {
     title: "Silverwood",
     image: imageMap["Silverwood"],
+    path: "/materials",
   },
   {
     title: "Shuttering plywood PF grade / MR grade",
-  
     image: imageMap["Plywood"],
+    path: "/materials",
   },
 ];
 
@@ -266,29 +272,32 @@ Premium construction materials, competitive pricing, and reliable delivery for e
 
         </div>
 
-        <div className="materials-grid">
+<div className="materials-grid">
 
-          {materials.map((item, index) => (
-            <div className="material-card" key={index}>
+  {materials.map((item, index) => (
+    <Link
+      to={item.path}
+      className="material-card"
+      key={index}
+    >
 
-              <img
-                src={item.image}
-                alt={item.title}
-              />
+      <img
+        src={item.image}
+        alt={item.title}
+      />
 
-              <div className="material-content">
+      <div className="material-content">
 
-                <span>{item.category}</span>
+        <span>{item.category}</span>
 
-                <h3>{item.title}</h3>
+        <h3>{item.title}</h3>
 
-             
-              </div>
+      </div>
 
-            </div>
-          ))}
+    </Link>
+  ))}
 
-        </div>
+</div>
 
       </section>
 
