@@ -34,6 +34,7 @@ import Plywood from "../assets/Plywood_pf_mf.png";
 import Plywood2 from "../assets/plywood2.JPG";
 import Plywood3 from "../assets/plywood3.JPG";
 import Plywood4 from "../assets/plywood4.jpg";
+import Plywood5 from "../assets/plywood5.jpeg";
 import { useLocation } from "react-router-dom";
 
 function Materials() {
@@ -77,7 +78,7 @@ function Materials() {
   id: "shuttering-plywood",
   name: "Shuttering plywood PF grade / MR grade",
   image: Plywood,
-  gallery: [Plywood2, Plywood3, Plywood4, Plywood],
+  gallery: [Plywood2, Plywood3, Plywood4, Plywood5, Plywood],
   desc: "High-quality plywood designed for shuttering, interior applications, and construction projects. Engineered for strength and durability, it offers excellent load-bearing capacity and reliable performance. Its water-resistant properties make it suitable for demanding environments, while the smooth surface ensures a clean finish. Ideal for residential, commercial, and industrial use, it is a dependable choice for heavy-duty applications."
 }
   ];
